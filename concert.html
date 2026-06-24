@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Concerts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="aboutus.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Concerts</h1>
+            <div class="hero-image">
+                <img src="concert-home.jpg" alt="Concert Scene" class="intro-image" >
+            </div>
+            
+            
+            <div class="event-options">
+                <button onclick="bookEvent('Concert')">Book a Slot</button>
+                <button onclick="viewPackages('Concert')">View Packages</button>
+                <button onclick="showInfo('schedule')">View Schedule</button>
+            </div>
+
+            <div class="booking-form" style="display: none;">
+                <h2>Book Concert Event</h2>
+                <input type="date" id="event-date">
+                <input type="time" id="event-time">
+                <input type="number" id="guests" placeholder="Number of Tickets">
+                <button onclick="submitBooking('Concert')">Confirm Booking</button>
+            </div>
+
+            <div class="package-view">
+                <h3>Concert Packages</h3>
+                <div class="package-container">
+                    <div class="package-card" onclick="window.location.href='standard-concert.html'">
+                        <img src="standard-concert.jpg" alt="Standard Package">
+                        <h4>Standard - $100</h4>
+                        <p>General Admission</p>
+                    </div>
+                    <div class="package-card" onclick="window.location.href='vip-concert.html'">
+                        <img src="vip-standard.jpg" alt="VIP Package">
+                        <h4>VIP - $250</h4>
+                        <p>Front Row + Meet & Greet</p>
+                    </div>
+                    <div class="package-card" onclick="window.location.href='premium-concert.html'">
+                        <img src="premium-concert.jpg" alt="Premium Package">
+                        <h4>Premium - $500</h4>
+                        <p>VIP + Backstage Pass</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-display">
+                <h3>Upcoming Concerts</h3>
+                <div class="schedule-container">
+                    <div class="schedule-card">
+                        <img src="rockfest.jpg" alt="Rock Fest">
+                        <p>Rock Fest - May 15, 2025</p>
+                    </div>
+                    <div class="schedule-card">
+                        <img src="jazz.jpg" alt="Jazz Night">
+                        <p>Jazz Night - June 20, 2025</p>
+                    </div>
+                    <div class="schedule-card">
+                        <img src="pop.jpg" alt="Pop Extravaganza">
+                        <p>Pop Extravaganza - July 10, 2025</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

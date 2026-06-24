@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Wedding Sangeet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Wedding Sangeet</h1>
+            <div id="photos" class="photo-gallery">
+                <div class="photo-card">
+                    <img src="sangeet1.jpg" alt="Sangeet 1">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet2.jpg" alt="Sangeet 2">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet3.jpg" alt="Sangeet 3">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet4.jpg" alt="Sangeet 4">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet5.jpg" alt="Sangeet 5">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet6.jpg" alt="Sangeet 6">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet7.jpg" alt="Sangeet 7">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="sangeet8.jpg" alt="Sangeet 8">
+                    <button class="select-button">Select</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

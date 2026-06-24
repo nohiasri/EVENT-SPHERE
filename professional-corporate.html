@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Professional Corporate Package</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                        <a href="contactus.html">Contact Us</a>
+                    </div>
+                </li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <main class="content">
+            <h1>Professional Corporate Package - $3000</h1>
+            <div class="package-layout">
+                <img src="professional-corporate.jpg" alt="Professional Package" class="intro-image" style="width: 40%;">
+                <div class="package-details">
+                    <div style="text-align: center; background-color: #f9f9f9; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+                        <h3 style="color: #333; font-family: 'Arial', sans-serif; font-size: 1.5em; margin-bottom: 15px;">Package Includes:</h3>
+                        <p style="color: #555; font-family: 'Verdana', sans-serif; font-size: 1.1em; margin: 8px 0;">- Professional Venue Selection</p>
+                        <p style="color: #555; font-family: 'Verdana', sans-serif; font-size: 1.1em; margin: 8px 0;">- Audio-Visual Setup</p>
+                        <p style="color: #555; font-family: 'Verdana', sans-serif; font-size: 1.1em; margin: 8px 0;">- Gourmet Catering Service</p>
+                    </div>
+                    <button onclick="bookEvent('Corporate')" 
+                        style="color: white; background-color: #ff69b4; padding: 12px 25px; font-size: 1.2em; font-family: 'Arial', sans-serif; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); transition: transform 0.3s, background-color 0.3s ease;" 
+                        onmouseover="this.style.backgroundColor='#ff85c1'; this.style.transform='scale(1.05)';" 
+                        onmouseout="this.style.backgroundColor='#ff69b4'; this.style.transform='scale(1)';">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

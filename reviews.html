@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Reviews</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Our Reviews</h1>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <img src="review1.jpg" alt="Review 1">
+                    <h4>John & Sarah</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>"An amazing wedding experience! The team was fantastic."</p>
+                </div>
+                <div class="review-card">
+                    <img src="review2.jpg" alt="Review 2">
+                    <h4>TechCorp</h4>
+                    <div class="rating">★★★★☆</div>
+                    <p>"Great corporate event, very professional."</p>
+                </div>
+                <div class="review-card">
+                    <img src="review3.jpeg" alt="Review 3">
+                    <h4>Emma's 5th Birthday</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>"The kids loved it! Perfect birthday party."</p>
+                </div>
+                <div class="review-card">
+                    <img src="review4.jpg" alt="Review 4">
+                    <h4>Music Fan</h4>
+                    <div class="rating">★★★★☆</div>
+                    <p>"Awesome concert experience, great seats."</p>
+                </div>
+                <div class="review-card">
+                    <img src="review5.jpg" alt="Review 5">
+                    <h4>Ravi & Priya</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>"Beautiful decorations and food!"</p>
+                </div>
+                <div class="review-card">
+                    <img src="review6.jpg" alt="Review 6">
+                    <h4>Business Summit</h4>
+                    <div class="rating">★★★★☆</div>
+                    <p>"Well-organized, exceeded expectations."</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

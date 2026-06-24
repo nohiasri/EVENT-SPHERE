@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Contact Us</h1>
+            <p>Phone: +1-555-0123</p>
+            <p>Email: info@eventsphere.com</p>
+            <p>Address: 123 Event St, Celebration City</p>
+            <div class="social-icons">
+                <a href="https://facebook.com"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook"></a>
+                <a href="https://instagram.com"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+                <a href="https://whatsapp.com"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

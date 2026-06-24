@@ -1,0 +1,589 @@
+/* Replace your existing styles.css with this updated version */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #fff;
+    line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.3); /* Slight overlay for readability */
+}
+
+.menu-bar {
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(75, 0, 130, 0.5);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff6b6b;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li {
+    margin: 0 1rem;
+    position: relative;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff6b6b;
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    display: none;
+    min-width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-links li:hover .dropdown {
+    display: block;
+}
+
+.dropdown a {
+    display: block;
+    padding: 0.5rem 1rem;
+}
+
+.sub-dropdown {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    display: none;
+    min-width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown li:hover .sub-dropdown {
+    display: block;
+}
+
+.sidebar {
+    width: 250px;
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 2rem;
+    position: fixed;
+    left: 0;
+    top: 70px;
+    height: calc(100vh - 70px);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar h3 {
+    color: #ff6b6b;
+    margin-bottom: 1rem;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    position: relative; /* Needed for positioning dropdowns */
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 0.5rem 0;
+    transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+    color: #ff6b6b;
+    padding-left: 0.5rem;
+}
+
+/* Sidebar Dropdown */
+.sidebar .dropdown {
+    position: absolute;
+    left: 100%; /* Position to the right of the sidebar item */
+    top: 0;
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    display: none; /* Hidden by default */
+    min-width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar ul li:hover .dropdown {
+    display: block; /* Show on hover */
+}
+
+.sidebar .dropdown a {
+    padding: 0.5rem 1rem;
+}
+
+/* Sidebar Sub-Dropdown */
+.sidebar .sub-dropdown {
+    position: absolute;
+    left: 100%; /* Position to the right of the parent dropdown */
+    top: 0;
+    background: linear-gradient(90deg, #9724ea 0%, #800080 50%, #C71585 100%);
+    display: none; /* Hidden by default */
+    min-width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar .dropdown li:hover .sub-dropdown {
+    display: block; /* Show on hover */
+}
+
+.sidebar .sub-dropdown a {
+    padding: 0.5rem 1rem;
+}
+
+.back-button {
+    position: fixed;
+    top: 80px;
+    left: 260px;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(90deg, #ff6b6b 0%, #ff8787 100%);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.back-button:hover {
+    transform: scale(1.05);
+}
+
+.content {
+    margin-left: 250px;
+    margin-top: 70px;
+    padding: 2rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px - 3rem);
+}
+
+.event-content, .register-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #ff6b6b;
+    margin-bottom: 1rem;
+}
+
+.intro-image {
+    height: 350px;
+    width: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 1rem 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-image {
+    background: linear-gradient(rgba(75, 0, 130, 0.7), rgba(128, 0, 128, 0.7)), url('https://source.unsplash.com/random/1200x400?event');
+    background-size: cover;
+    height: 350px;
+    width: 600px;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-text {
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1rem;
+    text-align: center;
+    margin-top: auto;
+}
+
+/* Form Containers */
+.form-container, .booking-form, .package-view, .info-display, .register-container {
+    max-width: 800px;
+    width: 100%;
+    background: linear-gradient(135deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.form-container input, .booking-form input, .booking-form select, .register-container input {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border: none;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #333;
+}
+
+.form-container input::placeholder, .booking-form input::placeholder, .register-container input::placeholder {
+    color: #999;
+}
+
+.form-container button, .booking-form button, .register-container button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    background: linear-gradient(90deg, #ff6b6b 0%, #ff8787 100%);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.form-container button:hover, .booking-form button:hover, .register-container button:hover {
+    transform: scale(1.02);
+}
+
+/* Event Options */
+.event-options {
+    margin: 2rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.event-options button {
+    padding: 0.5rem 1rem;
+    background: linear-gradient(90deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.event-options button:hover {
+    transform: scale(1.05);
+}
+
+.package-view {
+    display: none;
+}
+
+.package-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.package-card {
+    width: 200px;
+    background: linear-gradient(135deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.package-card:hover {
+    transform: scale(1.05);
+}
+
+.package-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.package-card h4 {
+    color: #ff6b6b;
+    margin-bottom: 0.5rem;
+}
+
+.package-card p {
+    font-size: 0.9rem;
+}
+
+.info-display {
+    display: none;
+}
+
+.package-view h3, .info-display h3 {
+    color: #ff6b6b;
+    margin-bottom: 1rem;
+}
+
+/* Theme and Schedule Layouts */
+.theme-container, .schedule-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.theme-card, .schedule-card {
+    width: 200px;
+    background: linear-gradient(135deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-card:hover, .schedule-card:hover {
+    transform: scale(1.05);
+}
+
+.theme-card img, .schedule-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.theme-card p, .schedule-card p {
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* Package Layout for Detail Pages */
+.package-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 800px;
+    margin: 2rem 0;
+}
+
+.package-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Sub-Attribute Pages */
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.photo-card {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.food-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.food-buttons button {
+    padding: 0.5rem 1rem;
+    background: linear-gradient(90deg, #ff6b6b 0%, #ff8787 100%);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.food-buttons button:hover {
+    transform: scale(1.05);
+}
+
+.food-menu {
+    display: none;
+}
+
+/* Reviews Page */
+.reviews-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.review-card {
+    width: 500px;
+    background: linear-gradient(135deg, #4B0082 0%, #800080 50%, #C71585 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.review-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.review-card h4 {
+    color: #ff6b6b;
+    margin-bottom: 0.5rem;
+}
+
+.review-card p {
+    color: #fff;
+    font-size: 1rem;
+}
+
+.rating {
+    color: #ff6b6b;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Us Page */
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.social-icons img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* Sub-Attributes Section */
+.sub-attributes {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.sub-attributes h3 {
+    color: #ff6b6b;
+    margin-bottom: 1rem;
+}
+
+.sub-attributes .event-options {
+    margin-top: 1rem;
+}
+
+.photo-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+}
+
+.select-button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.select-button:hover {
+    background-color: #45a049;
+}
+
+.select-button:active {
+    background-color: #3d8b40;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Birthday Gifts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Birthday Gifts</h1>
+            <div id="photos" class="photo-gallery">
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift1" alt="Gift 1"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift2" alt="Gift 2"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift3" alt="Gift 3"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift4" alt="Gift 4"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift5" alt="Gift 5"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift6" alt="Gift 6"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift7" alt="Gift 7"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift8" alt="Gift 8"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift9" alt="Gift 9"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift10" alt="Gift 10"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift11" alt="Gift 11"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift12" alt="Gift 12"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift13" alt="Gift 13"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift14" alt="Gift 14"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift15" alt="Gift 15"></div>
+                <div class="photo-card"><img src="https://source.unsplash.com/random/200x150?gift16" alt="Gift 16"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

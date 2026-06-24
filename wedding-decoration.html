@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere - Wedding Decoration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video autoplay muted loop class="background-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <nav class="menu-bar">
+            <div class="logo">EventSphere</div>
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                    <div class="dropdown">
+                        <a href="about.html">About Us</a>
+                    </div>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li class="logout" style="display: none;"><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar">
+            <h3>Events</h3>
+            <ul>
+                <li>
+                    <a href="wedding.html">Wedding Events</a>
+                    <div class="dropdown">
+                        <a href="wedding-decoration.html">Decoration</a>
+                        <a href="wedding-sangeet.html">Sangeet</a>
+                        <a href="wedding-haldi.html">Haldi</a>
+                        <a href="wedding-food.html">Food</a>
+                    </div>
+                </li>
+                <li><a href="corporate.html">Corporate Events</a></li>
+                <li><a href="birthday.html">Birthday Parties</a>
+                    <div class="dropdown">
+                        <a href="birthday-decoration.html">Decoration</a>
+                        <a href="birthday-cakes.html">Cakes</a>
+                        <a href="birthday-gifts.html">Gifts</a>
+                    </div></li>
+                <li><a href="concert.html">Concerts</a></li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">Back</button>
+        <main class="content">
+            <h1>Wedding Decoration</h1>
+            <div id="samples" class="photo-gallery">
+                <div class="photo-card">
+                    <img src="weddec1.jpg" alt="Decor 1">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec2.jpg" alt="Decor 2">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec3.jpg" alt="Decor 3">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec4.jpg" alt="Decor 4">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec5.jpg" alt="Decor 5">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec6.jpg" alt="Decor 6">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec7.jpg" alt="Decor 7">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec8.jpg" alt="Decor 8">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec9.jpg" alt="Decor 9">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec10.jpg" alt="Decor 10">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec11.jpg" alt="Decor 11">
+                    <button class="select-button">Select</button>
+                </div>
+                <div class="photo-card">
+                    <img src="weddec12.jpg" alt="Decor 12">
+                    <button class="select-button">Select</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 EventSphere. All Rights Reserved. | Designed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
